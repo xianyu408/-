@@ -1,0 +1,5 @@
+windows:
+  - title_contains: "联系人或群聊窗口标题"
+    send_to: "wxid_or_chatroom_id"
+    kind: "private"
+    sandbox: "sandboxes/example"

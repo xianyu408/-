@@ -1,0 +1,12 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+*.egg-info/
+data/
+*.sqlite3
+*.log
+.downloads/
+downloads/
+windows.yaml
